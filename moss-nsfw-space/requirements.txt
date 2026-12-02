@@ -1,0 +1,7 @@
+diffusers>=0.38
+transformers>=5.3
+accelerate>=1.10
+safetensors>=0.6
+peft
+Pillow>=10
+spaces
